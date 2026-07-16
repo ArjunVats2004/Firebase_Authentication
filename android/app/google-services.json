@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "55994977872",
+    "project_id": "authentication-868d1",
+    "storage_bucket": "authentication-868d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:55994977872:android:337c21f298aecec4dd8b55",
+        "android_client_info": {
+          "package_name": "com.example.authentication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwK0wyxYFcxN12YpKSjMSx1DIZM5SxsHY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
